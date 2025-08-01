@@ -1,0 +1,15 @@
+Estimating algorithm efficiency is ________|to measure their actual execution time|to estimate their execution time|to estimate their growth function|2
+An input that results in the shortest\nexecution time is called the _____________.|best-case input|worst-case input|average-case input|0
+Why is the analysis often for the worst case?|Best-case is not representative|Worst-case is not representative,\nbut worst-case analysis is very useful.\nYou can show that the algorithm will\nnever be slower than the worst-case|Average-case analysis is ideal,\nbut difficult to perform, because it is\nhard to determine the relative\nprobabilities and distributions of\nvarious input instances for many problems|1,2
+Which of the following complexity is O(nlogn)|300n + 400n*n|23nlogn + 50|45n + 45nlogn + 503|n*n*n + nlogn|1,2
+On an average, linear search searches|the whole list|half of the list|just one element in the list|one fourth of the list|1
+What is the number of iterations in the\nfollowing loop:\nint count = 5;\nwhile (count < n) {\n  count = count + 3;\n}|n - 5|n - 3|n / 3 - 1|(n - 5) / 3|the ceiling of (n - 5) / 3|4
+For a sorted list of 1024 elements,\na binary search takes at most _______\ncomparisons.|11|100|512|6|0
+O(1) is ________.|constant time|logarithmic time|linear time|log-linear time|0
+The time complexity for the Towers of\nHonoi algorithm in the text is ________.|O(n)|O(n^2)|O(n^3)|O(2^n)|3
+The time complexity for the selection\nsort algorithm in the text is ________.|O(nlogn)|O(n^2)|O(logn)|O(2^n)|1
+The time complexity for the insertion\nsort algorithm in the text is ________.|O(nlogn)|O(n^2)|O(logn)|O(2^n)|1
+______________ approach is the process of\nsolving subproblems, then combining the\nsolutions of the subproblems to obtain\nan overall solution. This naturally leads\nto a recursive solution. However, it would\nbe inefficient to use recursion, because\nthe subproblems overlap. The key idea\nbehind dynamic programming is to solve\neach subproblem only once and store the\nresults for subproblems for later use to\navoid redundant computing of the subproblems.|Divide-and-conqure|Dynamic programming|Brutal-force|Backtracking|1
+The time complexity for the recursive\nFibnacci algorithm in the text is ________.|O(nlogn)|O(n^2)|O(logn)|O(2^n)|3
+The time complexity for the algorithm\nusing the dynamic programming approach is ________.|O(n)|O(n^2)|O(logn)|O(2^n)|0
+The time complexity for the Euclid?s\nalgorithm is ________.|O(n)|O(n^2)|O(logn)|O(2^n)|2

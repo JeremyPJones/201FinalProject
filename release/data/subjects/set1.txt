@@ -1,0 +1,2 @@
+What is 4+4?|8|16|12|0
+What is the capital of England?|London|Dublin|Edinburgh|0

@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Qt",
+            "type": "shell",
+            "command": "C:/Qt/Tools/mingw1310_64/bin/g++.exe",  // Compiler from Tools
+            "args": [
+                "-std=c++17",
+                "-IC:/Qt/6.8.4/mingw_64/include",  // Headers from 6.9.1
+                "-LC:/Qt/6.8.4/mingw_64/lib",       // Libraries from 6.9.1
+                "-lQt6Core",
+                "${file}",
+                "-o",
+                "${fileDirname}/${fileBasenameNoExtension}.exe"
+            ],
+            "group": "build",
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}

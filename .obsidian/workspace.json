@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "7ae19e4667d1a298",
+    "type": "split",
+    "children": [
+      {
+        "id": "1c3170b1aa989017",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "80895f8dbc6e2107",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4991044fc04ae464",
+    "type": "split",
+    "children": [
+      {
+        "id": "cfc363633f62e0bb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5bd67bac99b6bfe4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "53e9015f3c1348c0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "532f1539742064ac",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "482937e70f07e050",
+    "type": "split",
+    "children": [
+      {
+        "id": "59afd7e4eaba4ed3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "09a7691ef395d35a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "64be8897917d4313",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "df9d20a0d30caca7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "031b83b89dc13847",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "80895f8dbc6e2107",
+  "lastOpenFiles": [
+    "201Project",
+    "release/quiz_app.exe",
+    "quiz_app.exe",
+    "libwinpthread-1.dll",
+    "libstdc++-6.dll",
+    "libgcc_s_seh-1.dll",
+    "build/CMakeFiles/Progress/11",
+    "build/CMakeFiles/Progress/10",
+    "build/CMakeFiles/Progress/9",
+    "build/CMakeFiles/quiz_app.dir/stBCd3bq",
+    "build/CMakeFiles/Progress/12",
+    "libs/glfw - Copy/docs/html/search/mag_seld.svg",
+    "libs/glfw - Copy/docs/html/search/mag_sel.svg",
+    "libs/glfw - Copy/docs/html/search/mag_d.svg",
+    "libs/glfw - Copy/docs/html/search/mag.svg",
+    "libs/glfw - Copy/docs/html/search/close.svg",
+    "libs/glfw - Copy/docs/html/tab_sd.png",
+    "libs/glfw - Copy/docs/html/tab_s.png",
+    "libs/glfw - Copy/docs/html/tab_hd.png",
+    "libs/glfw - Copy/docs/html/tab_h.png",
+    "libs/glfw - Copy/docs/html/tab_bd.png",
+    "libs/glfw - Copy/README.md",
+    "libs/glfw - Copy/LICENSE.md",
+    "libs/imgui - Copy/misc/freetype/README.md",
+    "libs/imgui - Copy/examples/example_sdl3_opengl3/README.md",
+    "libs/imgui - Copy/examples/example_sdl2_sdlrenderer2/README.md",
+    "libs/imgui - Copy/examples/example_sdl2_opengl3/README.md",
+    "libs/imgui - Copy/examples/example_sdl2_opengl2/README.md",
+    "libs/imgui - Copy/examples/example_glfw_wgpu/README.md",
+    "libs/imgui - Copy/examples/example_apple_metal/README.md",
+    "libs/imgui - Copy/examples/example_allegro5/README.md",
+    "libs/imgui - Copy/docs/README.md",
+    "libs/imgui - Copy/docs/EXAMPLES.md",
+    "libs/imgui - Copy/docs/FONTS.md",
+    "libs/imgui - Copy/docs/FAQ.md",
+    "libs/imgui - Copy/docs/CONTRIBUTING.md",
+    "libs/imgui - Copy/docs/BACKENDS.md",
+    "release/data/subjects/Intro-C++/Readme.md",
+    "data/subjects/Intro-C++/Readme.md",
+    "data/subjects/set1/Readme.md",
+    "data/subjects/Readme.md",
+    "Readme.md"
+  ]
+}

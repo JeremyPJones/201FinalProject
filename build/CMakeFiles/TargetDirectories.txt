@@ -1,0 +1,4 @@
+C:/Users/jerem/Windows/Desktop/Finalproject/build/CMakeFiles/imgui.dir
+C:/Users/jerem/Windows/Desktop/Finalproject/build/CMakeFiles/quiz_app.dir
+C:/Users/jerem/Windows/Desktop/Finalproject/build/CMakeFiles/edit_cache.dir
+C:/Users/jerem/Windows/Desktop/Finalproject/build/CMakeFiles/rebuild_cache.dir

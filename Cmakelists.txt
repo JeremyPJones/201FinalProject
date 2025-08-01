@@ -1,0 +1,64 @@
+cmake_minimum_required(VERSION 3.10)
+project(FinalProject)
+
+# Set C++ standard
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# GLFW Configuration
+set(GLFW_ROOT ${CMAKE_SOURCE_DIR}/libs/glfw)
+set(GLFW_INCLUDE_DIR ${GLFW_ROOT}/include)
+set(GLFW_LIBRARY ${GLFW_ROOT}/lib-mingw-w64/libglfw3.a)
+
+if(NOT EXISTS ${GLFW_INCLUDE_DIR}/GLFW/glfw3.h)
+    message(FATAL_ERROR "GLFW header missing at ${GLFW_INCLUDE_DIR}/GLFW/glfw3.h")
+endif()
+
+add_library(glfw STATIC IMPORTED)
+set_target_properties(glfw PROPERTIES
+    IMPORTED_LOCATION ${GLFW_LIBRARY}
+    INTERFACE_INCLUDE_DIRECTORIES ${GLFW_INCLUDE_DIR}
+)
+
+# ImGui Configuration
+set(IMGUI_SOURCES
+    ${CMAKE_SOURCE_DIR}/libs/imgui/imgui.cpp
+    ${CMAKE_SOURCE_DIR}/libs/imgui/imgui_draw.cpp
+    ${CMAKE_SOURCE_DIR}/libs/imgui/imgui_widgets.cpp
+    ${CMAKE_SOURCE_DIR}/libs/imgui/imgui_tables.cpp
+    ${CMAKE_SOURCE_DIR}/libs/imgui/backends/imgui_impl_glfw.cpp
+    ${CMAKE_SOURCE_DIR}/libs/imgui/backends/imgui_impl_opengl3.cpp
+)
+
+add_library(imgui STATIC ${IMGUI_SOURCES})
+target_include_directories(imgui PUBLIC
+    ${CMAKE_SOURCE_DIR}
+    ${CMAKE_SOURCE_DIR}/core
+    ${CMAKE_SOURCE_DIR}/questions
+    ${CMAKE_SOURCE_DIR}/questions/MC
+    ${CMAKE_SOURCE_DIR}/libs/imgui
+    ${CMAKE_SOURCE_DIR}/libs/imgui/backends
+    ${CMAKE_SOURCE_DIR}/core/results
+    ${GLFW_INCLUDE_DIR}
+)
+
+# Main Application
+add_executable(quiz_app
+    ${CMAKE_SOURCE_DIR}/main.cpp
+    ${CMAKE_SOURCE_DIR}/core/questionBank.cpp
+    ${CMAKE_SOURCE_DIR}/questions/MC/multChoice.cpp
+    ${CMAKE_SOURCE_DIR}/core/results.cpp
+)
+
+target_include_directories(quiz_app PUBLIC
+    ${CMAKE_SOURCE_DIR}
+    ${CMAKE_SOURCE_DIR}/core
+    ${CMAKE_SOURCE_DIR}/questions
+    ${CMAKE_SOURCE_DIR}/questions/MC
+    ${CMAKE_SOURCE_DIR}/libs/imgui
+    ${CMAKE_SOURCE_DIR}/libs/imgui/backends
+    ${CMAKE_SOURCE_DIR}/core/results
+    ${GLFW_INCLUDE_DIR}
+)
+
+target_link_libraries(quiz_app imgui glfw opengl32)
